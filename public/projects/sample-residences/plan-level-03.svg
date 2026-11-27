@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#fff"/>
+  <text x="20" y="40" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="4" fill="#888">PLACEHOLDER PLAN · LEVEL 03</text>
+  <rect x="250" y="285.00000000000006" width="400" height="200" fill="none" stroke="#111" stroke-width="4"/>
+  <text x="450" y="393.00000000000006" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#111">Living room</text>
+  <rect x="650" y="86.00000000000003" width="260" height="220" fill="none" stroke="#111" stroke-width="4"/>
+  <text x="780" y="204.00000000000003" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#111">Kitchen &amp; dining</text>
+  <rect x="20" y="86.00000000000003" width="260" height="220" fill="none" stroke="#111" stroke-width="4"/>
+  <text x="150" y="204.00000000000003" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#111">Bedroom</text>
+  <rect x="190" y="585" width="520" height="90" fill="none" stroke="#111" stroke-width="4"/>
+  <text x="450" y="638" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#111">Balcony</text>
+</svg>

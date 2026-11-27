@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* Design tokens. Swap --font-display to GT Alpina once licensed files are in public/fonts. */
+@theme inline {
+  --font-sans: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+  --color-ink: #111111;
+  --color-muted: #5f5f5f;
+  --color-rule: #e2e2e2;
+  --color-paper: #ffffff;
+  --color-accent: #24483b;
+  --radius-ui: 2px;
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html,
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* 360° viewer: our own loading and error states replace PSV's spinner and error overlay. */
+.psv-loader-container,
+.psv-overlay {
+  display: none !important;
+}
+
+/* Door hotspots (PSV markers, rendered outside React). The ring sits on the door; the label trails it. */
+.hotspot {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+.hotspot-ring {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #fff;
+  border-radius: 9999px;
+  background: rgb(255 255 255 / 0.25);
+  box-shadow: 0 1px 6px rgb(0 0 0 / 0.35);
+}
+.hotspot-ring::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border-radius: 9999px;
+  background: #fff;
+}
+.hotspot-label {
+  position: absolute;
+  top: 50%;
+  left: 36px;
+  transform: translateY(-50%);
+  padding: 8px 10px;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--color-ink);
+  background: #fff;
+  box-shadow: 0 1px 6px rgb(0 0 0 / 0.2);
+  transition:
+    background-color 200ms,
+    color 200ms;
+}
+.hotspot:hover .hotspot-label {
+  color: #fff;
+  background: var(--color-ink);
+}
+
+/* Over imagery, pair the accent ring with a white halo so it reads on dark and light photos. */
+.on-image:focus-visible {
+  outline-color: var(--color-paper);
+  box-shadow: 0 0 0 4px var(--color-accent);
+}
